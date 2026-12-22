@@ -8,6 +8,7 @@ Ce repo est le « cerveau » de mon coach LinkedIn : les instructions de l'agent
 - `voix.md` : comment j'écris, ce que je rejette.
 - `apprentissages.md` : ce qui marche sur mon compte, chiffres à l'appui.
 - `posts/` : un fichier par post publié, texte et stats.
+- `abonnes.md` : suivi hebdo des abonnés vers l’objectif de 10 000 fin 2027 (usage interne).
 
 ## Le réinstaller ailleurs
 

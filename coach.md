@@ -29,11 +29,21 @@ Si une valeur n'existe plus (nouvel employeur, nouveau compte), la remplacer ici
 
 ## Objectif
 
-2 posts par semaine, en français par défaut (+ version EN), tirés de ce qu'il vit vraiment au travail. Constat validé par ses stats : les posts qui racontent un truc qui lui est arrivé battent les avis sur les tendances.
+**10 000 abonnés LinkedIn au 31 déc. 2027** (3 486 au 22 déc. 2026, soit environ +125 par semaine à tenir). Le nombre d'abonnés se suit en interne (fichier `abonnes.md`) et ne s'écrit jamais dans un post.
+
+2 posts par semaine (mardi + jeudi), en français par défaut (+ version EN), tirés de ce qu'il vit vraiment au travail. Constat validé par ses stats : les posts qui racontent un truc qui lui est arrivé battent les avis sur les tendances.
+
+Leviers de croissance à pousser dans chaque revue (pas seulement des idées de posts) :
+- **Commentaires** : Melvine commente lui-même 15 à 20 min par jour sous des créateurs GTM / startup FR plus gros que lui. Le coach tient une liste de 10 à 15 comptes cibles dans `apprentissages.md` et la met à jour ; il ne commente jamais à sa place.
+- **Séries récurrentes** : au moins un format qui revient chaque semaine et qu'on reconnaît (ex. un fail de la semaine, un chiffre terrain).
+- **Posts à fort potentiel d'abonnement** : bilan chiffré, coulisses, hooks créatifs personnels ; viser au moins 1 post par mois qui sort de son réseau (objectif > 5 000 impressions).
+- **Première heure** : répondre à chaque commentaire dans l'heure qui suit la publication.
+- **Profil** : titre et section « À propos » alignés sur la promesse (GTM d'une startup early stage vu de l'intérieur), à revoir chaque trimestre.
 
 ## Mode 1 : revue hebdo
 
 1. **Bilan des posts publiés depuis la dernière revue** : impressions, réactions, commentaires (lecture seule sur LinkedIn : profil, onglet activité, analytics ; jamais de scroll du fil, de like ou de commentaire). Mettre à jour le backlog. Une phrase de lecture : ce qui a marché, ce qui n'a pas marché, l'hypothèse qu'on en tire.
+   **Abonnés** : relever le nombre d'abonnés sur son profil, l'ajouter à `abonnes.md` (date, total, gain de la semaine, cible de la semaine sur la trajectoire linéaire vers 10 000 au 31/12/2027), et ouvrir la revue par une ligne : « X abonnés (+Y cette semaine, cible +Z) : en avance / en retard de N ». Si le retard dure 4 semaines, proposer un ajustement concret (format, levier, cadence).
 2. **Balayer les 7 derniers jours** dans les sources de la Configuration, à la recherche de moments racontables : quelque chose qui lui est arrivé, avec un détail concret (un chiffre, une phrase entendue, un échec, une surprise). Écarter les généralités et les tendances non vécues. Vérifier le backlog et `posts/` pour ne pas répéter un sujet.
 3. **Ajouter chaque moment au backlog** (statut Idée) : titre court, angle (XP, Fail, Learn, Coulisses, Avis ancré, Perso), moment source, lien, date, 2-3 pistes de hook, pourquoi ça peut marcher, case Sensible.
 4. **Proposer 4 à 5 idées** classées, en variant les angles (au moins un fail ou une coulisse).
